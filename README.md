@@ -1,6 +1,7 @@
 # Java Fundamentals
 
-Fundamentos da linguagem Java e exercícios práticos desenvolvidos durante minha jornada de aprendizado.
+F
+undamentos da linguagem Java e exercícios práticos desenvolvidos durante minha jornada de aprendizado.
 
 ## Conteúdos
 - Variáveis e tipos de dados
